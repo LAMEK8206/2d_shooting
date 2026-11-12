@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dhdqyvng2y2qh"]
+
+[ext_resource type="Texture2D" uid="uid://q7u3xgimj1v4" path="res://side-scrolling-shooting/assets/terrain.png" id="1_5sct3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wa6is"]
+size = Vector2(48, 46)
+
+[node name="terrain" type="StaticBody2D" unique_id=1413100322]
+
+[node name="terrain" type="Sprite2D" parent="." unique_id=1809788939]
+texture = ExtResource("1_5sct3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1710035008]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_wa6is")

@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://dpy0pce8vce0c"]
+
+[ext_resource type="PackedScene" uid="uid://dhdqyvng2y2qh" path="res://side-scrolling-shooting/scens/terrain.tscn" id="1_fodcl"]
+[ext_resource type="PackedScene" uid="uid://b03og1ylymem" path="res://side-scrolling-shooting/scens/side_sctlling_shooting.tscn" id="2_8ee33"]
+[ext_resource type="PackedScene" uid="uid://dl6la5mjrlnae" path="res://2d_playermovement_sidescroll_and_topdown/scenes/player.tscn" id="2_y0vlq"]
+
+[node name="demo" type="Node2D" unique_id=862664421]
+
+[node name="terrain" type="Node2D" parent="." unique_id=453101264]
+metadata/_edit_lock_ = true
+
+[node name="terrain" parent="terrain" unique_id=1413100322 instance=ExtResource("1_fodcl")]
+position = Vector2(0, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain2" parent="terrain" unique_id=1105745144 instance=ExtResource("1_fodcl")]
+position = Vector2(48, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain3" parent="terrain" unique_id=903275352 instance=ExtResource("1_fodcl")]
+position = Vector2(96, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain4" parent="terrain" unique_id=432625269 instance=ExtResource("1_fodcl")]
+position = Vector2(144, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain5" parent="terrain" unique_id=1469836389 instance=ExtResource("1_fodcl")]
+position = Vector2(192, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain6" parent="terrain" unique_id=1627119677 instance=ExtResource("1_fodcl")]
+position = Vector2(240, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain7" parent="terrain" unique_id=1821176908 instance=ExtResource("1_fodcl")]
+position = Vector2(290, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain8" parent="terrain" unique_id=887087699 instance=ExtResource("1_fodcl")]
+position = Vector2(338, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain9" parent="terrain" unique_id=175746359 instance=ExtResource("1_fodcl")]
+position = Vector2(386, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain10" parent="terrain" unique_id=21370709 instance=ExtResource("1_fodcl")]
+position = Vector2(434, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain11" parent="terrain" unique_id=1180302265 instance=ExtResource("1_fodcl")]
+position = Vector2(482, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain12" parent="terrain" unique_id=2013871777 instance=ExtResource("1_fodcl")]
+position = Vector2(530, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain13" parent="terrain" unique_id=1214358814 instance=ExtResource("1_fodcl")]
+position = Vector2(578, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain14" parent="terrain" unique_id=1011849196 instance=ExtResource("1_fodcl")]
+position = Vector2(626, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain15" parent="terrain" unique_id=1131750954 instance=ExtResource("1_fodcl")]
+position = Vector2(674, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain16" parent="terrain" unique_id=413767132 instance=ExtResource("1_fodcl")]
+position = Vector2(722, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain17" parent="terrain" unique_id=1697982372 instance=ExtResource("1_fodcl")]
+position = Vector2(770, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain18" parent="terrain" unique_id=891493838 instance=ExtResource("1_fodcl")]
+position = Vector2(818, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain19" parent="terrain" unique_id=1784791957 instance=ExtResource("1_fodcl")]
+position = Vector2(868, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain20" parent="terrain" unique_id=645763252 instance=ExtResource("1_fodcl")]
+position = Vector2(916, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain21" parent="terrain" unique_id=1713011076 instance=ExtResource("1_fodcl")]
+position = Vector2(964, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain22" parent="terrain" unique_id=1982516631 instance=ExtResource("1_fodcl")]
+position = Vector2(1012, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain23" parent="terrain" unique_id=1149621430 instance=ExtResource("1_fodcl")]
+position = Vector2(1060, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain24" parent="terrain" unique_id=1958432407 instance=ExtResource("1_fodcl")]
+position = Vector2(1108, 623)
+metadata/_edit_group_ = true
+
+[node name="terrain25" parent="terrain" unique_id=625164828 instance=ExtResource("1_fodcl")]
+position = Vector2(1156, 623)
+metadata/_edit_group_ = true
+
+[node name="player" parent="." unique_id=897432133 instance=ExtResource("2_y0vlq")]
+position = Vector2(578, 429)
+scale = Vector2(8, 8)
+
+[node name="side-sctlling-shooting" parent="player" unique_id=821322980 instance=ExtResource("2_8ee33")]
+scale = Vector2(0.125, 0.125)

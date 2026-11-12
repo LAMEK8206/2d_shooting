@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bir2vqe5y460"]
+
+[ext_resource type="Script" uid="uid://dagdwu8h3mojw" path="res://side-scrolling-shooting/scripts/bulet.gd" id="1_2w7d8"]
+[ext_resource type="Texture2D" uid="uid://b3jvppmtpb0p6" path="res://side-scrolling-shooting/assets/shooting-UI.png" id="1_i8l2f"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wa6is"]
+radius = 6.0
+height = 26.0
+
+[node name="bulet" type="Area2D" unique_id=1228053049]
+script = ExtResource("1_2w7d8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1328083071]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_i8l2f")
+region_enabled = true
+region_rect = Rect2(512, 0, 512, 512)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1315022185]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_wa6is")
+
+[node name="Timer" type="Timer" parent="." unique_id=1684717701]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
