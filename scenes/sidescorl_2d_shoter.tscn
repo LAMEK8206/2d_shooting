@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cb10f7awbh6s2"]
+
+[ext_resource type="Texture2D" uid="uid://b3jvppmtpb0p6" path="res://sidescrol_with_buten_shoter_2d/assets/shooting-UI.png" id="1_56t1f"]
+[ext_resource type="Script" uid="uid://gsaleb0qr6p" path="res://sidescrol_with_buten_shoter_2d/scripts/sidescorl_2d_shoter.gd" id="1_bvwce"]
+
+[node name="sidescorl_2d_shoter" type="Node2D" unique_id=1117647826]
+script = ExtResource("1_bvwce")
+
+[node name="gun" type="Node2D" parent="." unique_id=1075585511]
+
+[node name="Sprite2D" type="Sprite2D" parent="gun" unique_id=382977441]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_56t1f")
+region_enabled = true
+region_rect = Rect2(0, 0, 512, 512)
+
+[node name="barel" type="Node2D" parent="gun" unique_id=1857032990]
+position = Vector2(28, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="gun/barel" unique_id=636061155]
+position = Vector2(-0.99999994, 0)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_56t1f")
+region_enabled = true
+region_rect = Rect2(1536, 0, 513, 512)
+
+[node name="site" type="Node2D" parent="." unique_id=941263460]
+position = Vector2(0, 18)
+
+[node name="Sprite2D" type="Sprite2D" parent="site" unique_id=1517142094]
+rotation = 1.5707964
+scale = Vector2(0.02, 0.02)
+texture = ExtResource("1_56t1f")
+region_enabled = true
+region_rect = Rect2(1024, 0, 512, 512)

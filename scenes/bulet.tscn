@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cobkefi4m3fbh"]
+
+[ext_resource type="Texture2D" uid="uid://b3jvppmtpb0p6" path="res://sidescrol_with_buten_shoter_2d/assets/shooting-UI.png" id="1_1x2kq"]
+[ext_resource type="Script" uid="uid://clpapdgck4m2v" path="res://sidescrol_with_buten_shoter_2d/scripts/bulet.gd" id="1_qc1na"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wa6is"]
+radius = 3.0
+height = 18.0
+
+[node name="bulet" type="Area2D" unique_id=348270339 groups=["bulet"]]
+script = ExtResource("1_qc1na")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1602390522]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_1x2kq")
+region_enabled = true
+region_rect = Rect2(512, 0, 512, 512)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1207798686]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_wa6is")
+
+[node name="Timer" type="Timer" parent="." unique_id=543025905]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://q7u3xgimj1v4"
-path="res://.godot/imported/terrain.png-9bf32e00a1a3c1c234216cffa63554c8.ctex"
+path="res://.godot/imported/terrain.png-378b34cb4b0766ad7a13afe5d71d99de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://side-scrolling-shooting/assets/terrain.png"
-dest_files=["res://.godot/imported/terrain.png-9bf32e00a1a3c1c234216cffa63554c8.ctex"]
+source_file="res://sidescrol_with_buten_shoter_2d/assets/terrain.png"
+dest_files=["res://.godot/imported/terrain.png-378b34cb4b0766ad7a13afe5d71d99de.ctex"]
 
 [params]
 

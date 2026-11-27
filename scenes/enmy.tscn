@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ckcn2ddcfvev6"]
+
+[ext_resource type="Texture2D" uid="uid://b3jvppmtpb0p6" path="res://sidescrol_with_buten_shoter_2d/assets/shooting-UI.png" id="1_fw4d3"]
+[ext_resource type="Script" uid="uid://df4wnqukic46h" path="res://sidescrol_with_buten_shoter_2d/scripts/enmy.gd" id="1_jis8a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wa6is"]
+radius = 39.45884
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3qn6"]
+radius = 36.124783
+
+[node name="enmy" type="CharacterBody2D" unique_id=566115300]
+script = ExtResource("1_jis8a")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1556203261]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_fw4d3")
+region_enabled = true
+region_rect = Rect2(2048, 0, 513, 512)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=809804550]
+shape = SubResource("CircleShape2D_wa6is")
+
+[node name="hit_box" type="Area2D" parent="." unique_id=468489980]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hit_box" unique_id=96033904]
+shape = SubResource("CircleShape2D_p3qn6")
+
+[connection signal="area_entered" from="hit_box" to="." method="_on_hit_box_area_entered"]

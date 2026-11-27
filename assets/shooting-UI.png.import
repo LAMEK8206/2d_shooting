@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3jvppmtpb0p6"
-path="res://.godot/imported/shooting-UI.png-bef67daf711186ad54c477ef176a6507.ctex"
+path="res://.godot/imported/shooting-UI.png-f3e1da84157a132d23f75935f3778e6f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://side-scrolling-shooting/assets/shooting-UI.png"
-dest_files=["res://.godot/imported/shooting-UI.png-bef67daf711186ad54c477ef176a6507.ctex"]
+source_file="res://sidescrol_with_buten_shoter_2d/assets/shooting-UI.png"
+dest_files=["res://.godot/imported/shooting-UI.png-f3e1da84157a132d23f75935f3778e6f.ctex"]
 
 [params]
 
