@@ -8,7 +8,7 @@ script = ExtResource("1_bvwce")
 
 [node name="gun" type="Node2D" parent="." unique_id=1075585511]
 
-[node name="Sprite2D" type="Sprite2D" parent="gun" unique_id=382977441]
+[node name="gun_sprite" type="Sprite2D" parent="gun" unique_id=382977441]
 scale = Vector2(0.05, 0.05)
 texture = ExtResource("1_56t1f")
 region_enabled = true

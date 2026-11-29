@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ce2bgurmj0cwl"]
 
 [ext_resource type="Texture2D" uid="uid://q7u3xgimj1v4" path="res://sidescrol_with_buten_shoter_2d/assets/terrain.png" id="1_3cowc"]
+[ext_resource type="PackedScene" uid="uid://dl6la5mjrlnae" path="res://2d_playermovement_sidescroll_and_topdown-main/scenes/player.tscn" id="3_eg1cj"]
 [ext_resource type="PackedScene" uid="uid://cb10f7awbh6s2" path="res://sidescrol_with_buten_shoter_2d/scenes/sidescorl_2d_shoter.tscn" id="3_nf44o"]
 [ext_resource type="PackedScene" uid="uid://ckcn2ddcfvev6" path="res://sidescrol_with_buten_shoter_2d/scenes/enmy.tscn" id="4_eg1cj"]
 
@@ -8,9 +9,6 @@
 size = Vector2(1192, 48)
 
 [node name="demo" type="Node2D" unique_id=1650719514]
-
-[node name="sidescorl_2d_shoter" parent="." unique_id=1117647826 instance=ExtResource("3_nf44o")]
-position = Vector2(626, 454.99997)
 
 [node name="grund" type="Node2D" parent="." unique_id=868301349]
 metadata/_edit_lock_ = true
@@ -126,3 +124,11 @@ position = Vector2(886, 557)
 
 [node name="enmy2" parent="." unique_id=152830684 instance=ExtResource("4_eg1cj")]
 position = Vector2(176, 557)
+
+[node name="player" parent="." unique_id=897432133 instance=ExtResource("3_eg1cj")]
+position = Vector2(499, 350)
+scale = Vector2(4, 4)
+player_mode = false
+
+[node name="sidescorl_2d_shoter" parent="player" unique_id=1117647826 instance=ExtResource("3_nf44o")]
+scale = Vector2(0.2, 0.2)
